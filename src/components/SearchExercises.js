@@ -62,3 +62,5 @@ const SearchExercises = ({ setExercises, bodyPart, setBodyPart }) => {
 };
 
 export default SearchExercises;
+
+# updated 2021-04-07T21:53:38

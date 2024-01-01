@@ -49,3 +49,5 @@ const ExerciseDetail = () => {
 };
 
 export default ExerciseDetail;
+
+# updated 2024-01-01T06:14:27

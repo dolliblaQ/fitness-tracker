@@ -54,3 +54,5 @@ const Detail = ({ exerciseDetail }) => {
 export default Detail;
 
 # updated 2021-05-11T13:11:36
+
+# updated 2024-03-08T13:37:54

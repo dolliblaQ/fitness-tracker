@@ -24,3 +24,5 @@ const SimilarExercises = ({ targetMuscleExercises, equipmentExercises }) => (
 export default SimilarExercises;
 
 # updated 2023-12-01T10:14:58
+
+# updated 2025-07-06T17:17:56
